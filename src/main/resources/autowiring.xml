@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="faculty" class="autowiring.Faculty">
+        <property name="id" value="FI"></property>
+        <property name="name" value="Faculty of Information Technology"></property>
+    </bean>
+
+    <bean id="departmentByName" class="autowiring.Department" autowire="byName">
+        <property name="id" value="DP1"></property>
+        <property name="name" value="Department 1"></property>
+    </bean>
+
+    <bean id="departmentByType" class="autowiring.Department" autowire="byType">
+        <property name="id" value="DP2"></property>
+        <property name="name" value="Department 2"></property>
+    </bean>
+
+    <bean id="departmentByConstructor" class="autowiring.Department" autowire="constructor">
+        <property name="id" value="DP3"></property>
+        <property name="name" value="Department 3"></property>
+    </bean>
+</beans>

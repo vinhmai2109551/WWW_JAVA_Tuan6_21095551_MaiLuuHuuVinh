@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="addressBean" class="bai1.Address">
+        <property name="city" value="Ho Chi Minh City"/>
+        <property name="state" value="HCM"/>
+        <property name="country" value="Vietnam"/>
+    </bean>
+
+    <bean id="employeeSetter" class="bai1.Employee">
+        <property name="id" value="101"/>
+        <property name="name" value="Nguyen Van     A"/>
+        <property name="address" ref="addressBean"/>
+    </bean>
+
+    <bean id="employeeConstructor" class="bai1.Employee">
+        <constructor-arg value="102"/>
+        <constructor-arg value="Nguyen Thi B"/>
+        <constructor-arg ref="addressBean"/>
+    </bean>
+
+</beans>

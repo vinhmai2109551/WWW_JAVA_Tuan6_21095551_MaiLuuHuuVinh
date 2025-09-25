@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="student1" class="example.Student">
+        <property name="id" value="101"></property>
+        <property name="name" value="Nguyen Van A"></property>
+    </bean>
+
+    <bean id="class1" class="example.Class_">
+        <property name="classId" value="DHKTPM17C"></property>
+        <property name="className" value="Dai Hoc KTPM17C"></property>
+    </bean>
+
+    <bean id="student2" class="example.Student">
+        <property name="id" value="102"></property>
+        <property name="name" value="Nguyen Van B"></property>
+        <property name="class_" ref="class1"></property>
+    </bean>
+
+    <bean id="student3" class="example.Student">
+        <constructor-arg name="id" value="103"></constructor-arg>
+        <constructor-arg name="name" value="Nguyen Van Anh"></constructor-arg>
+        <constructor-arg name="class_" ref="class1"></constructor-arg>
+    </bean>
+</beans>
